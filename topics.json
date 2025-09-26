@@ -1,0 +1,461 @@
+[
+  {
+    "title": "Stabilitätsgesetz (1967) – Magisches Viereck/Sechseck & Zielkonflikte",
+    "slug": "stabilitaetsgesetz-magisches-viereck",
+    "summary": "Grundgesetz der deutschen Wirtschafts- und Stabilitätspolitik: Ziele, Erweiterungen und Zielkonflikte.",
+    "tags": [
+      "Stabilität",
+      "Viereck",
+      "Sechseck",
+      "Zielkonflikt"
+    ],
+    "sections": {
+      "definition": "Das Stabilitäts- und Wachstumsgesetz (1967) verpflichtet Bund und Länder, für Preisniveaustabilität, hohen Beschäftigungsstand, außenwirtschaftliches Gleichgewicht und stetiges, angemessenes Wachstum zu sorgen. Häufig zum magischen Viereck erweitert; mit Nachhaltigkeit/Verteilung teils als Sechseck gedacht.",
+      "bullets": [
+        "Ziele: Preisstabilität, Vollbeschäftigung, außenwirtschaftliches Gleichgewicht, angemessenes Wachstum.",
+        "Magisches Sechseck (Erweiterung): + Umweltschutz/Nachhaltigkeit, + gerechte Einkommens-/Vermögensverteilung.",
+        "Zielkonflikte: z. B. Anti-Inflationspolitik ↔ Arbeitslosigkeit; Exportüberschüsse ↔ Binnenkaufkraft.",
+        "Indikatoren: VPI/Inflationsrate, Arbeitslosenquote, Leistungsbilanzsaldo, reales BIP-Wachstum."
+      ],
+      "example": "In einer Inflation erhöht die EZB die Zinsen (Preisniveaustabilität), was Investitionen dämpfen kann (Wachstum/Beschäftigung).",
+      "tip": "Merke: Ziele nie isoliert betrachten – stets auf Zielkonflikte/Komplementaritäten prüfen!",
+      "related": [
+        "jahreswirtschaftsbericht",
+        "stabiles-preisniveau",
+        "aussenwirtschaftliches-gleichgewicht"
+      ]
+    }
+  },
+  {
+    "title": "Sachverständigenrat (Wirtschaftsweise) – Auftrag & Gutachten",
+    "slug": "sachverstaendigenrat",
+    "summary": "Unabhängiges Gremium zur Begutachtung der gesamtwirtschaftlichen Lage und Entwicklung.",
+    "tags": [
+      "Wirtschaftsweise",
+      "Gutachten",
+      "Politikberatung"
+    ],
+    "sections": {
+      "definition": "Der Sachverständigenrat zur Begutachtung der gesamtwirtschaftlichen Entwicklung („Wirtschaftsweise“) berät Politik und Öffentlichkeit mit Analysen, Diagnosen und Empfehlungen.",
+      "bullets": [
+        "Auftrag: Jahresgutachten, Sondergutachten bei Bedarf.",
+        "Rolle: evidenzbasierte Politikberatung, aber keine Entscheidungskompetenz.",
+        "Unabhängigkeit: Mitglieder auf Zeit, plural besetzt.",
+        "Einfluss: liefert Referenzrahmen für Debatten (z. B. Schuldenbremse, Energiepreise)."
+      ],
+      "example": "Das Jahresgutachten bewertet Konjunktur, Inflation und Finanzpolitik und enthält Szenarien.",
+      "tip": "In Klausuren: Rat als Quelle einordnen (unabhängig, aber normativ gefärbt möglich).",
+      "related": [
+        "jahreswirtschaftsbericht",
+        "konjunkturprognosen"
+      ]
+    }
+  },
+  {
+    "title": "Jahreswirtschaftsbericht – Funktion & Bezug zu Zielen",
+    "slug": "jahreswirtschaftsbericht",
+    "summary": "Bericht der Bundesregierung zur wirtschaftlichen Lage, Zielen und Maßnahmen.",
+    "tags": [
+      "Bericht",
+      "Regierung",
+      "Ziele"
+    ],
+    "sections": {
+      "definition": "Der Jahreswirtschaftsbericht (JWB) stellt die Lage der deutschen Wirtschaft dar, erläutert Ziele sowie wirtschaftspolitische Maßnahmen im Rahmen des Stabilitätsgesetzes.",
+      "bullets": [
+        "Inhalt: Lagebild, Prognosen, Zielbezug (magisches Viereck/Sechseck).",
+        "Steuerungsfunktion: Legt Leitlinien der Wirtschafts-/Finanzpolitik für das Jahr fest.",
+        "Transparenz: Grundlage für parlamentarische Debatte und Öffentlichkeit."
+      ],
+      "example": "Ein JWB betont z. B. Investitionsförderung und Klimaschutz zur Stärkung des Wachstums.",
+      "tip": "Verknüpfe JWB mit Indikatoren der vier/sechs Ziele – zeigt Prüfungskompetenz.",
+      "related": [
+        "stabilitaetsgesetz-magisches-viereck",
+        "konjunkturprognosen"
+      ]
+    }
+  },
+  {
+    "title": "Angemessenes & stetiges Wirtschaftswachstum – qualitativ vs. quantitativ",
+    "slug": "wirtschaftswachstum-qualitativ-vs-quantitativ",
+    "summary": "Wachstum messen und bewerten: mehr Output vs. bessere Qualität/Nachhaltigkeit.",
+    "tags": [
+      "Wachstum",
+      "Qualität",
+      "Nachhaltigkeit"
+    ],
+    "sections": {
+      "definition": "Quantitatives Wachstum meint die Zunahme des realen BIP. Qualitatives Wachstum fokussiert Lebensqualität, Verteilung, Umwelt und Resilienz.",
+      "bullets": [
+        "Quantitativ: reales BIP, Pro-Kopf-BIP, Trendwachstum.",
+        "Qualitativ: Emissionen, Ressourcenproduktivität, Gesundheit, Bildung, Teilhabe.",
+        "Stetigkeit: Vermeidung starker Schwankungen (Konjunkturstabilisierung)."
+      ],
+      "example": "Förderung grüner Investitionen erhöht BIP und senkt Emissionen – qualitatives Wachstum.",
+      "tip": "Merke: Wachstum ≠ Wohlstand. Immer Grenzen des BIP anführen.",
+      "related": [
+        "bip-und-wohlstand",
+        "nationaler-wohlfahrtsindex"
+      ]
+    }
+  },
+  {
+    "title": "Human Development Index (HDI) – Komponenten & Aussagekraft",
+    "slug": "human-development-index",
+    "summary": "Mehrdimensionaler Entwicklungsindex: Lebenserwartung, Bildung, Einkommen.",
+    "tags": [
+      "HDI",
+      "Entwicklung",
+      "Wohlstand"
+    ],
+    "sections": {
+      "definition": "Der HDI misst menschliche Entwicklung über Lebenserwartung, Bildungsniveau und Einkommen je Kopf (kaufkraftbereinigt).",
+      "bullets": [
+        "Komponenten: Health (LE), Education (Schul-/Studienjahre), Income (GNI p. c.).",
+        "Aussage: Ländervergleich jenseits des BIP, aber Aggregat verschleiert Ungleichheit.",
+        "Erweiterungen: Inequality-adjusted HDI (IHDI)."
+      ],
+      "example": "Land A hat höheres BIP, aber niedrigere Bildung – HDI relativiert reines Einkommensmaß.",
+      "tip": "Bei Vergleichen: Methodik und Datenqualität kurz erwähnen.",
+      "related": [
+        "bip-und-wohlstand",
+        "nationaler-wohlfahrtsindex"
+      ]
+    }
+  },
+  {
+    "title": "Nationaler Wohlfahrtsindex (NWI) – Korrekturen am BIP",
+    "slug": "nationaler-wohlfahrtsindex",
+    "summary": "Wohlstandsmessung mit Umwelt- und Sozialkorrekturen zum BIP.",
+    "tags": [
+      "NWI",
+      "Wohlstand",
+      "Umwelt"
+    ],
+    "sections": {
+      "definition": "Der NWI passt die Wirtschaftsleistung um Umweltkosten, unbezahlte Arbeit, Einkommensverteilung u. a. an, um Wohlstand näherungsweise abzubilden.",
+      "bullets": [
+        "Plus: Haushaltsarbeit, ehrenamtliche Leistungen.",
+        "Minus: Umwelt- und Ressourcenschäden, Kriminalitätskosten.",
+        "Ziel: Lebensqualität statt reine Markttransaktionen."
+      ],
+      "example": "Ölkatastrophe steigert BIP (Aufräumarbeiten), senkt aber NWI (Umweltschäden).",
+      "tip": "In Aufgaben: NWI als Ergänzung, nicht Ersatz des BIP diskutieren.",
+      "related": [
+        "human-development-index",
+        "bip-und-wohlstand"
+      ]
+    }
+  },
+  {
+    "title": "Vollbeschäftigung – Definition & natürliche Arbeitslosigkeit",
+    "slug": "vollbeschaeftigung",
+    "summary": "Arbeitsmarktziel nahe an der Kapazitätsgrenze – ohne Überhitzung.",
+    "tags": [
+      "Arbeitsmarkt",
+      "NAIRU",
+      "Beschäftigung"
+    ],
+    "sections": {
+      "definition": "Vollbeschäftigung liegt vor, wenn die Arbeitslosenquote nahe der strukturellen/ natürlichen Rate liegt (ohne Inflationsdruck).",
+      "bullets": [
+        "Indikatoren: Arbeitslosenquote, Erwerbstätigenquote, offene Stellen.",
+        "NAIRU/IUR: Inflationsstabile Arbeitslosenrate als Orientierung.",
+        "Politik: Qualifizierung, Mobilität, Matching verbessern."
+      ],
+      "example": "Enger Arbeitsmarkt → Löhne steigen, Gefahr steigender Inflation.",
+      "tip": "Merke: 0 % Arbeitslosigkeit ist kein realistisches Ziel.",
+      "related": [
+        "formen-der-arbeitslosigkeit"
+      ]
+    }
+  },
+  {
+    "title": "Formen der Arbeitslosigkeit – Messung & Instrumente",
+    "slug": "formen-der-arbeitslosigkeit",
+    "summary": "Friktional, saisonal, konjunkturell, strukturell – und was dagegen hilft.",
+    "tags": [
+      "Arbeitslosigkeit",
+      "Instrumente",
+      "Messung"
+    ],
+    "sections": {
+      "definition": "Arbeitslosigkeit hat verschiedene Ursachen und erfordert zielgenaue Instrumente.",
+      "bullets": [
+        "Friktional: Suchprozesse (kurzfristig).",
+        "Saisonal: wetter-/saisonbedingt (z. B. Bau, Tourismus).",
+        "Konjunkturell: Nachfrageschwäche.",
+        "Strukturell: Qualifikations-/Regionmismatch, technologischer Wandel.",
+        "Messung: ILO-Definition vs. registrierte Arbeitslosigkeit.",
+        "Instrumente: Kurzarbeit, Qualifizierung, aktive Arbeitsmarktpolitik, Nachfrageimpulse."
+      ],
+      "example": "Nachfrageeinbruch → Kurzarbeit stabilisiert Beschäftigung in der Rezession.",
+      "tip": "Immer Ursache-Instrument-Passung prüfen!",
+      "related": [
+        "vollbeschaeftigung",
+        "konjunkturzyklus"
+      ]
+    }
+  },
+  {
+    "title": "Stabiles Preisniveau – VPI, Inflation/Deflation, Zielgröße",
+    "slug": "stabiles-preisniveau",
+    "summary": "Preisniveaustabilität, Messung über Verbraucherpreisindex und Zielkorridore.",
+    "tags": [
+      "Inflation",
+      "VPI",
+      "EZB"
+    ],
+    "sections": {
+      "definition": "Preisniveaustabilität meint geringe, vorhersehbare Inflation. Gemessen wird über den VPI (Warenkorb).",
+      "bullets": [
+        "Inflation ≠ einzelne Preissteigerung; es geht um das allgemeine Preisniveau.",
+        "EZB-Ziel: mittelfristig 2 % Inflation (symmetrisch).",
+        "Deflation: gefährlich (Aufschub von Käufen, Schuldenlast steigt)."
+      ],
+      "example": "Energiepreisschock → Gesamtinflation steigt; Kerninflation betrachtet Preise ohne Energie/Nahrung.",
+      "tip": "Unterscheide zwischen Inflation, Teuerungsrate, Kerninflation.",
+      "related": [
+        "stabilitaetsgesetz-magisches-viereck",
+        "konjunkturprognosen"
+      ]
+    }
+  },
+  {
+    "title": "Außenwirtschaftliches Gleichgewicht – Zahlungsbilanz & Wechselkurs",
+    "slug": "aussenwirtschaftliches-gleichgewicht",
+    "summary": "Leistungsbilanz, Kapitalverkehr und Wechselkurse in Balance.",
+    "tags": [
+      "Außenhandel",
+      "Leistungsbilanz",
+      "Wechselkurs"
+    ],
+    "sections": {
+      "definition": "Ein außenwirtschaftliches Gleichgewicht liegt vor, wenn Leistungs- und Kapitalverkehrssalden tragfähig sind und keine destabilisierten Wechselkurse verursachen.",
+      "bullets": [
+        "Zahlungsbilanz: Leistungsbilanz, Kapital-/Finanzkonto, Devisenbilanz.",
+        "Indikator (DE): Leistungsbilanzsaldo in % des BIP (Richtwerte der EU).",
+        "Wechselkurs: beeinflusst Exporte/Importe (Preis-/Wettbewerbsfähigkeit)."
+      ],
+      "example": "Aufwertung → Importe billiger, Exporte teurer → Leistungsbilanzsaldo sinkt.",
+      "tip": "Saldo nicht isoliert bewerten: demografie-/investitionsgetrieben?",
+      "related": [
+        "gesamtwirtschaftliche-nachfrage",
+        "bip-und-wohlstand"
+      ]
+    }
+  },
+  {
+    "title": "BIP & Wohlstand – Grenzen des BIP",
+    "slug": "bip-und-wohlstand",
+    "summary": "Warum das BIP wichtig ist – und was es nicht misst.",
+    "tags": [
+      "BIP",
+      "Wohlstand",
+      "Grenzen"
+    ],
+    "sections": {
+      "definition": "Das Bruttoinlandsprodukt misst den Marktwert aller in einem Land produzierten Güter/Dienstleistungen. Es ist kein vollständiges Maß für Wohlstand.",
+      "bullets": [
+        "Grenzen: Verteilung, Umwelt, unbezahlte Arbeit, Schattenwirtschaft.",
+        "Qualität: Produktqualität, Digitalisierung schwer abbildbar.",
+        "Komplementäre Indikatoren: HDI, NWI, Glücksindizes."
+      ],
+      "example": "Mehr Lkw-Verkehr steigert BIP (Transportleistungen), verringert aber Lebensqualität (Stau, Emissionen).",
+      "tip": "In Diskussionen immer Alternativen/Ergänzungen nennen.",
+      "related": [
+        "human-development-index",
+        "nationaler-wohlfahrtsindex"
+      ]
+    }
+  },
+  {
+    "title": "Konjunktur & Konjunkturzyklus – Phasen",
+    "slug": "konjunkturzyklus",
+    "summary": "Aufschwung, Boom, Abschwung, Depression – Merkmale und Politikreaktionen.",
+    "tags": [
+      "Konjunktur",
+      "Zyklus"
+    ],
+    "sections": {
+      "definition": "Die Konjunktur beschreibt kurzfristige Schwankungen der wirtschaftlichen Aktivität um den Trend.",
+      "bullets": [
+        "Aufschwung: steigende Produktion, Investitionen, Beschäftigung.",
+        "Boom: Kapazitätsengpässe, Löhne/Preise steigen.",
+        "Abschwung: sinkende Nachfrage/Investitionen.",
+        "Depression: Unterauslastung, hohe Arbeitslosigkeit.",
+        "Politik: antizyklisch stabilisieren."
+      ],
+      "example": "Staat erhöht in der Rezession Investitionen (Fiskalimpuls).",
+      "tip": "Diagramm: reale BIP-Linie um Trend zeichnen.",
+      "related": [
+        "konjunkturprognosen",
+        "investitionen"
+      ]
+    }
+  },
+  {
+    "title": "Konjunkturprognosen – Daten, Modelle & Unsicherheit",
+    "slug": "konjunkturprognosen",
+    "summary": "Wie Institute Prognosen erstellen – und warum sie sich ändern.",
+    "tags": [
+      "Prognose",
+      "Unsicherheit"
+    ],
+    "sections": {
+      "definition": "Konjunkturprognosen basieren auf Daten, Modellen und Annahmen; sie sind unsicher und werden laufend aktualisiert.",
+      "bullets": [
+        "Daten: Umfragen, Auftragsbestände, Preise, Außenhandel.",
+        "Modelle: Zeitreihen, strukturelle Modelle, Nowcasting.",
+        "Unsicherheit: Schocks, Datenrevisionen, Verhaltensänderungen."
+      ],
+      "example": "Energiepreisschock → Prognosen werden nach unten revidiert.",
+      "tip": "Immer Bandbreiten/ Szenarien nennen statt Punktwerten.",
+      "related": [
+        "konjunkturzyklus",
+        "politik-mix"
+      ]
+    }
+  },
+  {
+    "title": "Produktivität – Arbeits- & Kapitalproduktivität",
+    "slug": "produktivitaet",
+    "summary": "Effizienz der Faktoreinsätze – Schlüssel für Wachstum und Löhne.",
+    "tags": [
+      "Produktivität",
+      "Wachstum"
+    ],
+    "sections": {
+      "definition": "Produktivität misst Output pro Einheit eines Einsatzfaktors (Arbeit/Kapital) oder gesamtwirtschaftlich (TFP).",
+      "bullets": [
+        "Arbeitsproduktivität: BIP je Erwerbstätigen/Stunde.",
+        "Kapitalproduktivität: Output je Kapitaleinheit.",
+        "Determinanten: Technik, Qualifikation, Organisation, Wettbewerb."
+      ],
+      "example": "Digitalisierung erhöht TFP, ermöglicht höhere Löhne ohne Preisdruck.",
+      "tip": "In Aufgaben: Niveau vs. Wachstum der Produktivität unterscheiden.",
+      "related": [
+        "investitionen",
+        "wirtschaftswachstum-qualitativ-vs-quantitativ"
+      ]
+    }
+  },
+  {
+    "title": "Konjunkturtheorien – endogen & exogen",
+    "slug": "konjunkturtheorien",
+    "summary": "Warum Zyklen entstehen: innere Mechanismen vs. äußere Schocks.",
+    "tags": [
+      "Theorie",
+      "Zyklen"
+    ],
+    "sections": {
+      "definition": "Konjunkturzyklen lassen sich durch endogene Mechanismen (z. B. Kreditzyklen) oder exogene Schocks (z. B. Technologie, Politik) erklären.",
+      "bullets": [
+        "Endogen: Multiplikator-Akzelerator, Finanzzyklen.",
+        "Exogen: Rohstoffpreise, Innovationen, Politikwechsel.",
+        "Policy: automatische Stabilisatoren, antizyklische Maßnahmen."
+      ],
+      "example": "Kreditboom → Überinvestitionen → Korrektur → Rezession.",
+      "tip": "Mehrere Theorien gegenüberstellen statt eine zu absolut setzen.",
+      "related": [
+        "theorie-der-langen-wellen",
+        "politik-mix"
+      ]
+    }
+  },
+  {
+    "title": "Theorie der langen Wellen (Kondratieff) – Innovationszyklen",
+    "slug": "theorie-der-langen-wellen",
+    "summary": "Langfristige Wachstumsschübe durch Basisinnovationen (40–60 Jahre).",
+    "tags": [
+      "Kondratieff",
+      "Innovation"
+    ],
+    "sections": {
+      "definition": "Nach Kondratieff treiben Basisinnovationen lange Wellen des Wachstums (z. B. Dampfmaschine, Elektrizität, IT, KI).",
+      "bullets": [
+        "Phasen: Aufschwung durch Innovation – Reife – Sättigung – Übergang.",
+        "Komplementärgüter/Netzwerkeffekte prägen Diffusion.",
+        "Nicht deterministisch, aber nützliches Deutungsmuster."
+      ],
+      "example": "IT-Welle seit 1990ern; KI als möglicher neuer Schub.",
+      "tip": "Als Strukturhypothese nutzen, nicht als exakte Prognose.",
+      "related": [
+        "produktivitaet",
+        "investitionen"
+      ]
+    }
+  },
+  {
+    "title": "Gesamtwirtschaftliche Nachfrage (AD) – C + I + G + (X − M)",
+    "slug": "gesamtwirtschaftliche-nachfrage",
+    "summary": "Verwendungsseite des BIP: Konsum, Investitionen, Staat, Außenbeitrag.",
+    "tags": [
+      "Nachfrage",
+      "BIP"
+    ],
+    "sections": {
+      "definition": "Die aggregierte Nachfrage setzt sich aus privatem Konsum (C), Investitionen (I), Staatsausgaben (G) und Nettoexporten (X−M) zusammen.",
+      "bullets": [
+        "C: Einkommen, Erwartungen, Zinsen.",
+        "I: Zins, Gewinn-/Absatz-Erwartungen (q-Theorie), Unsicherheit.",
+        "G: Fiskalpolitik, automatische Stabilisatoren.",
+        "Außenbeitrag: Wechselkurs, Weltkonjunktur."
+      ],
+      "example": "Zinserhöhung → I sinkt → BIP-Wachstum schwächer.",
+      "tip": "AD ≠ AS: Angebotsseite gesondert betrachten (Kapazitäten, Preise).",
+      "related": [
+        "investitionen",
+        "politik-mix"
+      ]
+    }
+  },
+  {
+    "title": "Investitionen – Determinanten, Akzelerator & Multiplikator",
+    "slug": "investitionen",
+    "summary": "Warum Unternehmen investieren – und warum das konjunkturell wirkt.",
+    "tags": [
+      "Investition",
+      "Multiplikator",
+      "Akzelerator"
+    ],
+    "sections": {
+      "definition": "Investitionen hängen von Finanzierungskosten, Gewinnerwartungen und Auslastung ab. Über Multiplikator und Akzelerator wirken sie stark auf das BIP.",
+      "bullets": [
+        "Determinanten: Zins, Cashflow, Absatz, Unsicherheit.",
+        "Multiplikator: Nachfrageimpuls → Einkommen → weitere Nachfrage.",
+        "Akzelerator: Nachfrageanstieg → Kapazitätserweiterung → zusätzliche Investitionen."
+      ],
+      "example": "Staatsauftrag → höhere Auslastung → Unternehmen erweitern Kapazitäten.",
+      "tip": "Kurz vs. lang: Zins wirkt kurzfristig stärker auf I als auf C.",
+      "related": [
+        "gesamtwirtschaftliche-nachfrage",
+        "produktivitaet"
+      ]
+    }
+  },
+  {
+    "title": "Politik-Mix – Geld-, Fiskal- & Strukturpolitik",
+    "slug": "politik-mix",
+    "summary": "Abstimmung wirtschaftspolitischer Instrumente – Zielkonflikte beachten.",
+    "tags": [
+      "Geldpolitik",
+      "Fiskalpolitik",
+      "Strukturpolitik"
+    ],
+    "sections": {
+      "definition": "Ein kohärenter Politik-Mix kombiniert Geld-, Fiskal- und Strukturpolitik, um Stabilitätsziele zu erreichen und Zielkonflikte zu minimieren.",
+      "bullets": [
+        "Geldpolitik: Zins/Bilanz, Kreditkanal, Erwartungsmanagement.",
+        "Fiskalpolitik: antizyklisch, zielgenau, tragfähig (Schuldenregel).",
+        "Strukturpolitik: Wettbewerb, Bildung, Infrastruktur, Klima."
+      ],
+      "example": "Rezession: EZB lockert, Staat investiert; parallel Qualifizierungsprogramme.",
+      "tip": "Immer Transmission/Verzögerungen erwähnen (Inside/Outside Lags).",
+      "related": [
+        "konjunkturprognosen",
+        "stabilitaetsgesetz-magisches-viereck"
+      ]
+    }
+  }
+]
